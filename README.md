@@ -68,6 +68,8 @@ ytscrape comments https://youtu.be/dQw4w9WgXcQ --replies --sort newest --max 20
 
 ## MCP server
 
+<!-- mcp-name: io.github.vsmutok/ytscrape -->
+
 An optional [Model Context Protocol](https://modelcontextprotocol.io) server
 lets AI clients (Claude Code, Claude Desktop, Cursor, VS Code, …) scrape
 YouTube through ytscrape — no API key, no quota:
@@ -75,6 +77,9 @@ YouTube through ytscrape — no API key, no quota:
 ```bash
 pip install "ytscrape[mcp]"
 ```
+
+Or run it straight from PyPI — no install step — with the tiny
+[`ytscrape-mcp`](https://pypi.org/project/ytscrape-mcp/) launcher: `uvx ytscrape-mcp`.
 
 ```json
 {

@@ -1,0 +1,67 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ytscrape-mcp"
+version = "2.2.1"
+description = "PyPI launcher for the ytscrape MCP server — installs ytscrape[mcp] and provides the ytscrape-mcp command so `uvx ytscrape-mcp` resolves cleanly in MCP clients."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+
+authors = [
+    { name = "Vasyl Smutok", email = "vasyl.smutok@gmail.com" },
+]
+
+keywords = [
+    "youtube",
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "youtube-mcp",
+    "claude",
+    "ai-agents",
+]
+
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+dependencies = [
+    "ytscrape[mcp]>=2.2.0,<3",
+]
+
+[project.urls]
+Homepage = "https://github.com/vsmutok/ytscrape"
+Repository = "https://github.com/vsmutok/ytscrape"
+Documentation = "https://vsmutok.github.io/ytscrape/guides/mcp/"
+Issues = "https://github.com/vsmutok/ytscrape/issues"
+Changelog = "https://github.com/vsmutok/ytscrape/blob/main/CHANGELOG.md"
+
+[project.scripts]
+ytscrape-mcp = "ytscrape.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+bypass-selection = true
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "pyproject.toml",
+    "README.md",
+    "LICENSE",
+]

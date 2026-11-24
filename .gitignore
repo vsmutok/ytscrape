@@ -6,6 +6,7 @@ __pycache__/
 # Distribution / packaging
 build/
 dist/
+dist-mcp/
 *.egg-info/
 .eggs/
 wheels/

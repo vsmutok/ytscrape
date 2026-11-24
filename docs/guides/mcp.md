@@ -141,14 +141,16 @@ script:
     }
     ```
 
-Prefer a pinned install? Use `uvx` or `pipx` style commands:
+Prefer an on-demand run with [uv](https://docs.astral.sh/uv/)? The tiny
+[`ytscrape-mcp`](https://pypi.org/project/ytscrape-mcp/) launcher pulls in
+`ytscrape[mcp]` for you:
 
 ```json
 {
   "mcpServers": {
     "ytscrape": {
       "command": "uvx",
-      "args": ["--from", "ytscrape[mcp]", "ytscrape-mcp"]
+      "args": ["ytscrape-mcp"]
     }
   }
 }

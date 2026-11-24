@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.1] — 2026-10-19
+
+### Added
+
+- Companion PyPI package **`ytscrape-mcp`** — a thin launcher that installs
+  `ytscrape[mcp]` and provides the `ytscrape-mcp` console script under a
+  matching project name, so `uvx ytscrape-mcp` resolves cleanly in MCP clients
+  (including commands generated from the official MCP Registry entry).
+- `mcp-name: io.github.vsmutok/ytscrape` marker in the README, used by the
+  [MCP Registry](https://registry.modelcontextprotocol.io/) to verify package
+  ownership.
+
 ## [2.2.0] — 2026-10-18
 
 ### Added
